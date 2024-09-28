@@ -13,9 +13,27 @@
 
 </div>
 
-## 프로젝트 소개
-
 ## 조원 소개
+
+<table>
+   <tr>
+    <td align="center">조장</td>
+    <td align="center">스크럼 마스터</td>
+    <td align="center">기획 및 디자인 리드</td>
+  </tr>
+   <tr>
+    <td align="center"><b><a href="https://github.com/jaehwan-space">김재환</a></b></td>
+    <td align="center"><b><a href="https://github.com/joowon-jang">장주원</a></b></td>
+    <td align="center"><b><a href="https://github.com/siyo0723">김민지</a></b></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/jaehwan-space"><img src="https://avatars.githubusercontent.com/u/32737360?v=4" width="150px" /></a></td>
+    <td align="center"><a href="https://github.com/joowon-jang"><img src="https://avatars.githubusercontent.com/u/72129693?v=4" width="150px" /></a></td>
+    <td align="center"><a href="https://github.com/siyo0723"><img src="https://avatars.githubusercontent.com/u/127078595?v=4" width="150px" /></a></td>
+ 
+  </tr>
+
+</table>
 
 ## 데일리 스크럼
 **8월, 9월**
